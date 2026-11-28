@@ -100,6 +100,20 @@ Plain `grep` over `catalog/data/*.csv` also works and needs no runtime.
 
 `pbakaus/impeccable` references `.opencode/skills/impeccable/scripts/...` throughout. Since it is installed globally under `~/.config/opencode/skills`, those paths would not resolve from a project directory. All 99 occurrences in 23 files were rewritten to the absolute global path. Verified: `scripts/impeccable --help` and `--version` → `4.11.1`.
 
+## Hallmark render tier
+
+`puppeteer-core` is installed globally (`npm i -g puppeteer-core`). The render tier also needs Chrome with two container flags; `chrome-render.sh` in the demo folder wraps the binary with `--no-sandbox --disable-dev-shm-usage`. Run it with the local library and font paths:
+
+```sh
+CHROME_PATH=/home/vscode/scifi-demo/chrome-render.sh \
+LD_LIBRARY_PATH=/home/vscode/.local/share/chrome-deps/usr/lib/x86_64-linux-gnu \
+FONTCONFIG_FILE=/home/vscode/.local/share/fontconfig/fonts.conf \
+node /home/vscode/.config/opencode/skills/hallmark/scripts/sloplint.mjs \
+  index.html --url http://127.0.0.1:8000/ --render
+```
+
+It writes ten screenshots into `.hallmark/shots` and grades gates at 1280, 1440, 1920 and 375px. A static pass can be clean while the render pass still finds focus and geometry defects — see [09-end-to-end-validation.md](09-end-to-end-validation.md).
+
 ## Verification checklist before declaring a UI done
 
 1. Run `hallmark`'s `sloplint` (new page) or Impeccable's `impeccable detect` (existing UI).

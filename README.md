@@ -18,6 +18,7 @@ This repo records the full reasoning and setup behind our OpenCode frontend-desi
 | 06 | [Usage playbook](docs/06-usage-playbook.md) | Routing table and concrete workflows |
 | 07 | [Decisions and tradeoffs](docs/07-decisions-and-tradeoffs.md) | Decision log, conflicts resolved, what to revisit |
 | 08 | [Licences and sources](docs/08-licences-and-sources.md) | Upstream URLs, licences, and attribution duties |
+| 09 | [End-to-end validation](docs/09-end-to-end-validation.md) | The full-stack run on a real demo, the render tier, and what it caught |
 
 ## One-line summary
 

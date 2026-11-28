@@ -15,6 +15,9 @@
 | Add `frontend-design` despite overlap | 9 KB, zero dependencies, calibrated tell list; the pre-code gate is not owned by Hallmark. | Relying only on Hallmark's floor. |
 | Build a custom `design-toolkit` skill | Lets us carry datasets and licence knowledge without the lame workflows and token overhead of their parent projects. | Installing four more broad skills with overlapping triggers. |
 | Skip Taste Skill | Real finish gate, but 30–45 min / hundreds of thousands of tokens, opinionated house style, stale docs, security-badge warnings. | Adding a third gate alongside `sloplint` and `detect`. |
+| Install `puppeteer-core` and run Hallmark's render tier | Static lint and the browser MCP had both gone green, yet the render pass found two real focus/geometry defects. "Render tier not run" was a gap, not a footnote. | Accepting a static-only pass as sufficient. |
+| Wrap Chrome for the render tier | The render script does not pass `--no-sandbox` / `--disable-dev-shm-usage`, which this container requires. | Patching the skill's script or granting broader permissions. |
+| Dismiss gate 77 on the record | The demo is a single-screen instrument; six marketing sections would be padding, not information. | Inventing sections to silence the gate, or leaving it open as noise. |
 
 ## Conflicts found and resolved
 
