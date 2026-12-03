@@ -1,3 +1,11 @@
+---
+id: "10"
+title: Ponytail
+status: current
+tags: [ponytail, plugin, commands, skills, opencode]
+updated: 2026-12-03
+---
+
 # 10 — Ponytail: the always-on coding discipline
 
 Added 2026-12-03 at the user's request, using the source repo <https://github.com/DietrichGebert/ponytail>. This document records the install and how it coexists with the frontend-design toolkit; the upstream README is the authority on the method itself.

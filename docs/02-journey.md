@@ -1,3 +1,11 @@
+---
+id: "02"
+title: Journey
+status: history
+tags: [chronology, install, prune, research, ponytail]
+updated: 2026-11-28
+---
+
 # 02 — Journey
 
 How the setup went from "a list from a blog post" to a curated toolkit.

@@ -1,3 +1,11 @@
+---
+id: "09"
+title: End-to-end validation
+status: history
+tags: [validation, render-tier, sloplint, evidence, contrast]
+updated: 2026-11-28
+---
+
 # 09 — End-to-end validation
 
 The full stack was exercised against a real artifact: the Hollow Point Relay sci-fi demo (`/home/vscode/scifi-demo`). This document is the meta-lore from that run — not the demo itself.

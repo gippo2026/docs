@@ -1,3 +1,11 @@
+---
+id: "07"
+title: Decisions and tradeoffs
+status: reference
+tags: [decisions, tradeoffs, conflicts, revisit]
+updated: 2026-11-28
+---
+
 # 07 — Decisions and tradeoffs
 
 | Decision | Why | Rejected alternative |

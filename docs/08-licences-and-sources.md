@@ -1,3 +1,11 @@
+---
+id: "08"
+title: Licences and sources
+status: reference
+tags: [licences, sources, fonts, icons, imagery, components]
+updated: 2026-11-28
+---
+
 # 08 — Licences and sources
 
 ## Installed skills

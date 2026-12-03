@@ -1,3 +1,11 @@
+---
+id: "03"
+title: Skill inventory
+status: reference
+tags: [skills, inventory, routing, ponytail, dependency-graph]
+updated: 2026-11-28
+---
+
 # 03 — Skill inventory
 
 Final state: **21 global skills** — 15 design skills in `~/.config/opencode/skills` (auto-discovered, no config entry needed) plus 6 shipped by the Ponytail plugin in `~/.config/opencode/opencode.json`. See [10-ponytail.md](10-ponytail.md).

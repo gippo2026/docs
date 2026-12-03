@@ -1,3 +1,11 @@
+---
+id: "04"
+title: Tooling and MCP
+status: reference
+tags: [mcp, chrome, shadcn, python, tooling, verification, render-tier]
+updated: 2026-11-28
+---
+
 # 04 — Tooling and MCP
 
 Two global MCP servers in `~/.config/opencode/opencode.json`. Both verified connected.

@@ -1,3 +1,11 @@
+---
+id: "05"
+title: Research: goldmines
+status: history
+tags: [research, skills, assets, browser, licences]
+updated: 2026-11-28
+---
+
 # 05 — Research: the goldmines
 
 Three parallel deep-research tracks ran on 2026-11-28. Everything below is a distilled record; install counts and star counts are order-of-magnitude only and several directory pages were stale relative to upstream releases.

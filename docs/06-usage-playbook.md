@@ -1,3 +1,11 @@
+---
+id: "06"
+title: Usage playbook
+status: reference
+tags: [routing, workflows, usage, evidence]
+updated: 2026-11-28
+---
+
 # 06 — Usage playbook
 
 ## Routing table

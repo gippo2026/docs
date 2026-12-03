@@ -1,0 +1,112 @@
+{
+  "updated": "2026-12-03",
+  "purpose": "Agent-searchable index of the OpenCode frontend-design + Ponytail setup repo. Machine-readable state is in state/, executable procedures in scripts/.",
+  "entrypoints": {
+    "agent": "AGENTS.md",
+    "human": "README.md",
+    "state": "state/stack.json",
+    "skills": "state/skills.json",
+    "setup": "scripts/setup.sh",
+    "verify": "scripts/verify.sh",
+    "search": "scripts/search.sh"
+  },
+  "documents": [
+    {
+      "id": "00",
+      "path": "AGENTS.md",
+      "title": "Agent entry point",
+      "status": "current",
+      "tags": ["entrypoint", "routing", "rules", "opencode"],
+      "summary": "What to read by question, the four commands, and editing rules for agents."
+    },
+    {
+      "id": "01",
+      "path": "docs/01-context-and-post.md",
+      "title": "Context and the source post",
+      "status": "reference",
+      "tags": ["source-post", "principles", "anti-slop", "fact-check"],
+      "summary": "The Medium article that started it, fact-check of upstream repos, and the durable anti-AI-slop rules."
+    },
+    {
+      "id": "02",
+      "path": "docs/02-journey.md",
+      "title": "Journey",
+      "status": "history",
+      "tags": ["chronology", "install", "prune", "research", "ponytail"],
+      "summary": "Chronology from first install through prune, research, validation and the Ponytail addition."
+    },
+    {
+      "id": "03",
+      "path": "docs/03-skill-inventory.md",
+      "title": "Skill inventory",
+      "status": "reference",
+      "tags": ["skills", "inventory", "routing", "ponytail", "dependency-graph"],
+      "summary": "Every installed skill, what was archived, the dependency graph, and the six Ponytail skills."
+    },
+    {
+      "id": "04",
+      "path": "docs/04-tooling-and-mcp.md",
+      "title": "Tooling and MCP",
+      "status": "reference",
+      "tags": ["mcp", "chrome", "shadcn", "python", "tooling", "verification", "render-tier"],
+      "summary": "Exact MCP server shapes, browser flags and libraries, Python/puppeteer setup, and the verification checklist."
+    },
+    {
+      "id": "05",
+      "path": "docs/05-research-goldmines.md",
+      "title": "Research: goldmines",
+      "status": "history",
+      "tags": ["research", "skills", "assets", "browser", "licences"],
+      "summary": "Three research tracks with evidence, rankings and licence traps; why browser verification was promoted."
+    },
+    {
+      "id": "06",
+      "path": "docs/06-usage-playbook.md",
+      "title": "Usage playbook",
+      "status": "reference",
+      "tags": ["routing", "workflows", "usage", "evidence"],
+      "summary": "Intent-to-skill routing table, new-page/existing-site/review workflows, and the evidence bar."
+    },
+    {
+      "id": "07",
+      "path": "docs/07-decisions-and-tradeoffs.md",
+      "title": "Decisions and tradeoffs",
+      "status": "reference",
+      "tags": ["decisions", "tradeoffs", "conflicts", "revisit"],
+      "summary": "Decision log, conflicts resolved, and triggers that should change the setup."
+    },
+    {
+      "id": "08",
+      "path": "docs/08-licences-and-sources.md",
+      "title": "Licences and sources",
+      "status": "reference",
+      "tags": ["licences", "sources", "fonts", "icons", "imagery", "components"],
+      "summary": "Upstream URLs, licences and attribution duties for fonts, icons, imagery, components and utilities."
+    },
+    {
+      "id": "09",
+      "path": "docs/09-end-to-end-validation.md",
+      "title": "End-to-end validation",
+      "status": "history",
+      "tags": ["validation", "render-tier", "sloplint", "evidence", "contrast"],
+      "summary": "The real-demo run that proved static lint and browser passes were not enough."
+    },
+    {
+      "id": "10",
+      "path": "docs/10-ponytail.md",
+      "title": "Ponytail",
+      "status": "current",
+      "tags": ["ponytail", "plugin", "commands", "skills", "opencode"],
+      "summary": "Global plugin install, levels, commands, six skills and coexistence with the design toolkit."
+    }
+  ],
+  "artifacts": [
+    { "path": "state/stack.json", "what": "Installed versions, absolute paths, MCP server config, source repos" },
+    { "path": "state/skills.json", "what": "All 21 managed skills with id, layer, source, role, trigger, invocation, path" },
+    { "path": "state/chrome-deps.txt", "what": "Debian packages needed by Chrome in this container" },
+    { "path": "scripts/setup.sh", "what": "Idempotent full installer" },
+    { "path": "scripts/verify.sh", "what": "Live-vs-state verification" },
+    { "path": "scripts/search.sh", "what": "Full-text and tag search" },
+    { "path": "templates/", "what": "Templated files copied by setup.sh (design-toolkit skill, fontconfig, Chrome wrapper)" }
+  ]
+}

@@ -1,3 +1,11 @@
+---
+id: "01"
+title: Context and the source post
+status: reference
+tags: [source-post, principles, anti-slop, fact-check]
+updated: 2026-11-28
+---
+
 # 01 — Context and the source post
 
 ## Origin

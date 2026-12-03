@@ -1,0 +1,75 @@
+{
+  "updated": "2026-12-03",
+  "host": "/home/vscode",
+  "opencode": "2.4.3",
+  "authority": "~/.config/opencode/opencode.json is the live config; this file is the queryable snapshot. If they disagree, fix this file.",
+  "counts": { "designSkills": 15, "ponytailSkills": 6, "totalSkills": 21, "mcpServers": 2 },
+  "versions": {
+    "node": "26.14.0",
+    "python": "3.13.18",
+    "chrome": "158.0.8127.107",
+    "puppeteer-core": "26.0.0",
+    "hallmark": "2.0.0",
+    "impeccable": "4.11.1",
+    "ponytail": "5.3.3",
+    "chrome-devtools-mcp": "latest",
+    "shadcn": "latest"
+  },
+  "paths": {
+    "config": "/home/vscode/.config/opencode/opencode.json",
+    "skills": "/home/vscode/.config/opencode/skills",
+    "browsers": "/home/vscode/.local/share/browsers",
+    "chrome": "/home/vscode/.local/share/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome",
+    "chromeDeps": "/home/vscode/.local/share/chrome-deps/usr/lib/x86_64-linux-gnu",
+    "fonts": "/home/vscode/.local/share/fonts-root/usr/share/fonts",
+    "fontconfig": "/home/vscode/.local/share/fontconfig/fonts.conf",
+    "renderWrapper": "/home/vscode/.local/bin/chrome-render.sh",
+    "catalog": "/home/vscode/.config/opencode/skills/design-toolkit/reference/catalog",
+    "ponytailMode": "/home/vscode/.config/opencode/.ponytail-active",
+    "staging": "/tmp/opencode/src",
+    "cd4Log": "/tmp/opencode/cd4a.log"
+  },
+  "mcp": {
+    "chrome-devtools": {
+      "type": "local",
+      "command": [
+        "npx", "-y", "chrome-devtools-mcp@latest",
+        "--headless=true", "--isolated=true",
+        "--log-file=/tmp/opencode/cd4a.log",
+        "--chrome-arg=--no-sandbox", "--chrome-arg=--disable-dev-shm-usage",
+        "--executable-path=/home/vscode/.local/share/browsers/chrome/linux-158.0.8127.107/chrome-linux64/chrome",
+        "--viewport=1280x720", "--category-memory=false",
+        "--no-usage-statistics", "--no-performance-crux",
+        "--screenshot-format=jpeg", "--screenshot-quality=70",
+        "--screenshot-max-width=1280", "--screenshot-max-height=900",
+        "--idle-timeout=30m"
+      ],
+      "environment": {
+        "LD_LIBRARY_PATH": "/home/vscode/.local/share/chrome-deps/usr/lib/x86_64-linux-gnu",
+        "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS": "1"
+      },
+      "why": "Only MCP with get_css_styles (computed values, matched cascade, source lines) plus Lighthouse and traces; telemetry and CrUX disabled; JPEG and capped screenshots reduce context cost."
+    },
+    "shadcn": {
+      "type": "local",
+      "command": ["npx", "-y", "shadcn@latest", "mcp"],
+      "why": "Implementation layer for components from the official MIT registry; registry tools require a project components.json."
+    }
+  },
+  "sources": {
+    "hallmark": { "url": "https://github.com/Nutlope/hallmark.git", "ref": "default branch (package.json 2.0.0; no upstream tag)", "path": "skills/hallmark" },
+    "impeccable": { "url": "https://github.com/pbakaus/impeccable.git", "ref": "skill-v4.11.1", "path": ".opencode/skills/impeccable" },
+    "krehel": { "url": "https://github.com/jakubkrehel/skills.git", "ref": "HEAD", "path": "skills/*" },
+    "frontend-design": { "url": "https://github.com/anthropics/skills.git", "ref": "HEAD, sparse", "path": "skills/frontend-design" },
+    "ui-ux-pro-max-data": { "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git", "ref": "HEAD", "path": "cli/assets/{data,scripts}" },
+    "ponytail": { "url": "https://github.com/DietrichGebert/ponytail", "ref": "npm @dietrichgebert/ponytail", "package": "@dietrichgebert/ponytail", "path": "global plugin" }
+  },
+  "patches": [
+    { "target": "impeccable", "what": "99 occurrences of .opencode/skills/impeccable in 23 files rewritten to the absolute global path" },
+    { "target": "impeccable", "what": "description narrowed so it stops competing with hallmark and better-interface" },
+    { "target": "break, state-machine", "what": "dangling variant mentions repointed; archived skill is never recommended" }
+  ],
+  "setup": "scripts/setup.sh",
+  "verify": "scripts/verify.sh",
+  "search": "scripts/search.sh"
+}
