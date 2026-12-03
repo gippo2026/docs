@@ -12,6 +12,7 @@ How the setup went from "a list from a blog post" to a curated toolkit.
 | 6. Elite set | Added `frontend-design` (tiny pre-code calibration) and a custom `design-toolkit` carrying only the best datasets/tooling knowledge. Installed headless Chrome + local system libs, `chrome-devtools-mcp`, `shadcn` MCP, and Python 3.13 via mise. | **15 skills**, 2 connected MCPs, verified browser and catalog. |
 | 7. Documentation | This repo. | Full lore preserved. |
 | 8. End-to-end validation | Ran the full stack on a real demo: `hallmark`, `better-interface` + seven domains, `impeccable detect`, browser MCP. Installed `puppeteer-core` and a Chrome wrapper so Hallmark's render tier could run; fixed a second round of findings. | Static and render sweeps both clean, one gate dismissed on the record. Documented in [09-end-to-end-validation.md](09-end-to-end-validation.md). |
+| 9. Ponytail (2026-12-03) | Installed the global Ponytail plugin from `DietrichGebert/ponytail` on top of the finished design toolkit; verified plugin registration, the six skills and the command set. | 21 global skills total; the design layers, MCP servers and local tooling are unchanged. Documented in [10-ponytail.md](10-ponytail.md). |
 
 ## Why the prune mattered
 

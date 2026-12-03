@@ -1,6 +1,6 @@
 # 03 — Skill inventory
 
-Final state: **15 global skills** in `~/.config/opencode/skills`. OpenCode discovers them automatically; no entry in `opencode.json` is needed.
+Final state: **21 global skills** — 15 design skills in `~/.config/opencode/skills` (auto-discovered, no config entry needed) plus 6 shipped by the Ponytail plugin in `~/.config/opencode/opencode.json`. See [10-ponytail.md](10-ponytail.md).
 
 ## Kept — the elite set
 
@@ -59,3 +59,16 @@ state-machine ─────────── component states workbench
 break ─────────────────── hostile-input stress report
 design-toolkit ────────── reference data, not a workflow
 ```
+
+## Ponytail skills (always-on layer)
+
+Added 2026-12-03. These come from the `ponytail` plugin, not from `skills/`; the plugin registers them and injects its ruleset into every turn. They govern *how code is written* and do not collide with the design skills above.
+
+| Skill | Role | Invocation |
+|---|---|---|
+| `ponytail` | The core lazy-senior-dev ruleset: smallest complete change, reuse first, no cut corners on validation/security/accessibility | Auto, levels `lite` / `full` / `ultra` / `off` |
+| `ponytail-review` | Review a change for bugs, safety, real load, missing tests, slow paths and what to cut; reads connected code | Explicit, `/ponytail-review` |
+| `ponytail-audit` | Same check repo-wide, ranked, read-only | Explicit, `/ponytail-audit` |
+| `ponytail-debt` | Harvest `shortcut:` comments into a debt ledger, read-only | Explicit, `/ponytail-debt` |
+| `ponytail-gain` | Benchmark scoreboard | Explicit, `/ponytail-gain` |
+| `ponytail-help` | Quick reference for levels and commands | Explicit, `/ponytail-help` |
