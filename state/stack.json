@@ -46,6 +46,7 @@
       ],
       "environment": {
         "LD_LIBRARY_PATH": "/home/vscode/.local/share/chrome-deps/usr/lib/x86_64-linux-gnu",
+        "FONTCONFIG_FILE": "/home/vscode/.local/share/fontconfig/fonts.conf",
         "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS": "1"
       },
       "why": "Only MCP with get_css_styles (computed values, matched cascade, source lines) plus Lighthouse and traces; telemetry and CrUX disabled; JPEG and capped screenshots reduce context cost."
@@ -67,7 +68,8 @@
   "patches": [
     { "target": "impeccable", "what": "99 occurrences of .opencode/skills/impeccable in 23 files rewritten to the absolute global path" },
     { "target": "impeccable", "what": "description narrowed so it stops competing with hallmark and better-interface" },
-    { "target": "break, state-machine", "what": "dangling variant mentions repointed; archived skill is never recommended" }
+    { "target": "break, state-machine", "what": "dangling variant mentions repointed; archived skill is never recommended" },
+    { "target": "chrome-devtools", "what": "FONTCONFIG_FILE added to MCP env; without it headless Chrome cannot shape text and crashes on font-heavy pages" }
   ],
   "setup": "scripts/setup.sh",
   "verify": "scripts/verify.sh",

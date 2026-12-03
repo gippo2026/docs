@@ -49,6 +49,7 @@ grep -rq 'impeccable' "$SKILLS/impeccable/SKILL.md" 2>/dev/null && ! grep -rq '\
 for server in chrome-devtools shadcn; do
   grep -q "\"$server\"" "$CFG/opencode.json" 2>/dev/null && ok "config has $server" || bad "config has $server"
 done
+if node -e 'const c=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")); process.exit(c.mcp.servers["chrome-devtools"].environment.FONTCONFIG_FILE===process.argv[2]?0:1)' "$CFG/opencode.json" "$(get paths.fontconfig)" 2>/dev/null; then ok 'chrome-devtools passes FONTCONFIG_FILE'; else bad 'chrome-devtools passes FONTCONFIG_FILE'; fi
 if has opencode; then
   mcp="$(opencode mcp list 2>/dev/null || true)"
   echo "$mcp" | grep -q '✓ chrome-devtools' && ok 'chrome-devtools connected' || bad 'chrome-devtools connected'

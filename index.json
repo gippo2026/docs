@@ -48,8 +48,8 @@
       "path": "docs/04-tooling-and-mcp.md",
       "title": "Tooling and MCP",
       "status": "reference",
-      "tags": ["mcp", "chrome", "shadcn", "python", "tooling", "verification", "render-tier"],
-      "summary": "Exact MCP server shapes, browser flags and libraries, Python/puppeteer setup, and the verification checklist."
+      "tags": ["mcp", "chrome", "shadcn", "python", "tooling", "verification", "render-tier", "fontconfig"],
+      "summary": "Exact MCP server shapes, browser flags and libraries (including FONTCONFIG_FILE), Python/puppeteer setup, and the verification checklist."
     },
     {
       "id": "05",

@@ -52,7 +52,7 @@ docs/01-10         narrative lore, each with frontmatter (id/title/status/tags/u
 | 01 | [Context and the source post](docs/01-context-and-post.md) | The Medium article that started it, fact-check, and the rules we took from it |
 | 02 | [Journey](docs/02-journey.md) | Chronology: install → Impeccable → prune → deep research → elite set → Ponytail |
 | 03 | [Skill inventory](docs/03-skill-inventory.md) | Every installed skill, why it survived, what was archived, and the Ponytail layer |
-| 04 | [Tooling and MCP](docs/04-tooling-and-mcp.md) | Exact browser/shadcn/Python setup, commands, and verification |
+| 04 | [Tooling and MCP](docs/04-tooling-and-mcp.md) | Exact browser/shadcn/Python setup, fontconfig requirement, commands, and verification |
 | 05 | [Research: goldmines](docs/05-research-goldmines.md) | The three deep-research tracks with evidence, ranking, and licence traps |
 | 06 | [Usage playbook](docs/06-usage-playbook.md) | Routing table and concrete workflows |
 | 07 | [Decisions and tradeoffs](docs/07-decisions-and-tradeoffs.md) | Decision log, conflicts resolved, what to revisit |
